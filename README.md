@@ -1,16 +1,16 @@
-# 🧠 Lab 3: K-Means Clustering with Real Sales Data
+#  Lab 3: K-Means Clustering with Real Sales Data
 
 A beginner-friendly Jupyter Notebook lab that teaches **K-Means clustering** through a hands-on customer segmentation project using simulated Amazon sales data.
 
 ---
 
-## 📌 Overview
+##  Overview
 
 This lab walks through a complete machine learning workflow — from creating a dataset to interpreting business insights — using the K-Means clustering algorithm. Students learn how companies like Amazon, Netflix, and Spotify group customers based on their behavior.
 
 ---
 
-## 🎯 Learning Objectives
+##  Learning Objectives
 
 By the end of this lab, you will be able to:
 
@@ -21,7 +21,7 @@ By the end of this lab, you will be able to:
 
 ---
 
-## 🗂️ Dataset
+##  Dataset
 
 The dataset is generated directly in the notebook (no external file required). It simulates Amazon order data with the following columns:
 
@@ -36,7 +36,7 @@ The dataset is generated directly in the notebook (no external file required). I
 
 ---
 
-## 🔧 Technologies Used
+##  Technologies Used
 
 | Library       | Purpose                        |
 |---------------|--------------------------------|
@@ -46,7 +46,7 @@ The dataset is generated directly in the notebook (no external file required). I
 
 ---
 
-## 🚀 Getting Started
+##  Getting Started
 
 ### Prerequisites
 
@@ -73,7 +73,7 @@ pip install pandas scikit-learn matplotlib notebook
 
 ---
 
-## 📋 Lab Steps
+##  Lab Steps
 
 | Step | Description |
 |------|-------------|
@@ -94,19 +94,19 @@ pip install pandas scikit-learn matplotlib notebook
 
 ---
 
-## 📊 Sample Output
+##  Sample Output
 
 After running the notebook, clusters are interpreted as customer segments:
 
 | Cluster | Customer Type     | Avg. Spending | Marketing Strategy                          |
 |---------|-------------------|---------------|---------------------------------------------|
-| 0       | 💰 Budget          | ≤ $150        | Offer discounts to encourage larger orders  |
-| 1       | 🛒 Regular         | ≤ $250        | Loyalty rewards & personalized suggestions  |
-| 2       | ⭐ Premium         | > $250        | VIP treatment & exclusive products          |
+| 0       |  Budget          | ≤ $150        | Offer discounts to encourage larger orders  |
+| 1       |  Regular         | ≤ $250        | Loyalty rewards & personalized suggestions  |
+| 2       |  Premium         | > $250        | VIP treatment & exclusive products          |
 
 ---
 
-## ✏️ Exercises
+##  Exercises
 
 Try these challenges to deepen your understanding:
 
@@ -116,23 +116,23 @@ Try these challenges to deepen your understanding:
 
 ---
 
-## 📁 File Structure
+##  File Structure
 
 ```
-📦 your-repo-name/
- ┣ 📓 KMeans_Clustering.ipynb   # Main lab notebook
- ┗ 📄 README.md                 # This file
+ your-repo-name/
+ ┣  KMeans_Clustering.ipynb   # Main lab notebook
+ ┗  README.md                 # This file
 ```
 
 ---
 
-## 📄 License
+##  License
 
 This project is intended for **educational purposes**. Feel free to use and adapt it for learning or teaching.
 
 ---
 
-## 🙋 Author
+##  Author
 
 Created as part of a Machine Learning course lab series.  
 Feel free to open an issue or submit a pull request for improvements!
